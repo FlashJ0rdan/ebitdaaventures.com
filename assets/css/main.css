@@ -16,7 +16,7 @@
 
   /* Product accents — each product keeps its own color, used only as a thin
      rule + marker inside that product's module (sampled from each live site). */
-  --c-hojii: #5A1E8C;
+  --c-arkhive: #F2A93B;
   --c-tenforma: #9A4A2A;
   --c-tidzee: #0A9E77;
   --c-wdyw: #E0613F;
@@ -177,7 +177,7 @@ a { color: inherit; }
 .feature .product h3, .feature h3 { font-size: 3rem; }
 .product p { color: var(--text-muted); margin-bottom: 16px; max-width: 560px; }
 .product-actions { display: flex; flex-wrap: wrap; gap: 20px; }
-.p-hojii { --pc: var(--c-hojii); } .p-tenforma { --pc: var(--c-tenforma); } .p-tidzee { --pc: var(--c-tidzee); }
+.p-arkhive { --pc: var(--c-arkhive); } .p-tenforma { --pc: var(--c-tenforma); } .p-tidzee { --pc: var(--c-tidzee); }
 .p-wdyw { --pc: var(--c-wdyw); } .p-whoknew { --pc: var(--c-whoknew); } .p-tic { --pc: var(--c-tic); }
 
 /* ── Media split (cream band) ── */
